@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tiny5&display=swap');
+/* Импорт шрифтов из google fonts */
+
+/* Задаем шрифт всему тексту на сайте */
+a, p, button, h1, h2, h3{
+    font-family: "Montserrat", sans-serif;
+    color: azure;
+}
+a{
+    text-decoration: none; /* Убрать подчеркивание у ссылки по умолчанию*/
+}
+
+body{
+    background-color: rgb(9, 9, 9);
+    margin: 0; /* Убрать отступ снаружи по умолчанию */
+}
+
+header{
+    height: 8vh;           /* Задать фиксированную высоту шапки */
+    padding: 0px 8%;       /* Отступ срава и слева внутри шапки */
+
+    display: flex;          /* Задать адаптаптивное отображение */
+    justify-content: space-between; /* Создать равные отступ между элементами */
+    align-items: center;    /* Вертикальное выравнивание элемента внутри flex */
+}
+.logo{
+    font-family: "Tiny5";
+    font-size: 30px;
+    color: rgb(171, 221, 72);
+    letter-spacing: 1px;    /* Отступ между буквами */
+}
+nav{
+    height: 100%;
+
+    display: flex;
+    gap: 20px;              /* Отступ между элементами*/
+    align-items: center;    /* Вертикальное выравнивание элемента внутри flex */
+}

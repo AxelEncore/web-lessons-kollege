@@ -1,0 +1,133 @@
+.sec1{
+    width: 84%;
+    height: 92vh;
+    /* vh - занимает % экрана, на котором открыли сайт */
+    /* 100 vh - 100% экрана на котором открыти данную секцию */
+    /* % в отличии от vh занимаю 100% не экрана, а всей страницы сайта */
+    padding: 0px 8%;
+
+    display: flex;
+    flex-direction: column;     /* Расположить элементы друг за другом вертикально */
+    align-items: center;        /* Вертикальное выравнивание элемента внутри flex */
+    justify-content: center;    /* Авто отступ (центр - оступ сверху и снизу) */
+    background-image: url("../images/bg.gif");
+    background-size: cover;     /* Заполнить картинкой всю секцию */
+}
+
+.right-header{
+    display: flex;
+    gap: 20px;
+}
+.right-header > a > button{
+    padding: 10px 20px;
+}
+
+.themes{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.themes > #green, #blue, #purple, #theme-toggle{
+    width: 35px;
+    height: 35px;
+    padding: 10px;
+    border-radius: 100px;
+}
+
+.themes > #theme-toggle{
+    background-color: white;
+    padding: 0;
+}
+
+#blue{
+    background-color: cornflowerblue;
+}
+#purple{
+    background-color: violet;
+}
+
+.sec1 > h1{
+    font-size: 70px;
+    font-weight: 900;   
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: rgba(0, 0, 0, 0.405) 0px 0px 15px;
+    margin-bottom: 0;
+    /* Тень текста цвет, смещение по x, по y, размытие тени */
+    /* font-style: italic; */
+}
+.btns{
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+button{
+    padding: 15px 25px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(153, 196, 67);
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+/* hover - изменение стилей при наведении на элемент */
+button:hover{
+    box-shadow: 0 0 10px rgba(191, 237, 100, 0.763);
+}
+
+.sec2{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+}
+
+.left-img{
+    border-radius: 15px;
+}
+
+.right-content{
+    width: 30%;
+}
+
+.right-content > h2{
+    font-family: "Tiny5";
+    font-size: 70px;
+    letter-spacing: 4px;
+    color: rgb(171, 221, 72);
+    margin: 0;
+}
+.right-content > p{
+    font-weight: 200;
+    font-size: 18px;
+    color: aliceblue;
+    line-height: 30px;
+    margin-bottom: 45px;
+}
+.sec3{
+    display: flex;
+    width: 80%;
+    padding: 0 10%;
+    justify-content: space-between;
+}
+.card{
+    width: 20%;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+.card > img{
+    width: 100%;
+    border-radius: 10px;
+}
+.card > p{
+    color: rgb(17, 17, 17);
+    margin-bottom: 50px;
+}
+.card > a > button{
+    width: 100%;
+}

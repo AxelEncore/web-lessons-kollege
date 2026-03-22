@@ -1,0 +1,84 @@
+button{
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(153, 196, 67);
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+/* hover - изменение стилей при наведении на элемент */
+button:hover{
+    box-shadow: 0 0 10px rgba(191, 237, 100, 0.763);
+}
+
+section{
+    width: 100%;
+    height: 90vh;
+    background-image: url("../images/bg.gif");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form{
+    padding: 35px 30px;
+    background-color: rgba(202, 255, 96, 0.356);
+    width: 18%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+input[type="text"], input[type="password"], input[type="email"]{
+    width: 91%;
+    padding: 4.5% 4%;
+    border-radius: 8px;
+    border: 1px solid white;
+    background-color: transparent;
+}
+
+h2{
+    margin: 0 0 30px 0;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+input:focus, input{
+    color: azure;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+}
+
+input[type="button"]{
+    width: 100%;
+    padding: 4% 4%;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    font-family: "Montserrat", sans-serif;
+    color: rgb(140, 180, 59);
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.form > a{
+    margin-top: 25px;
+    text-align: center;
+    font-size: 14px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input::placeholder{
+    font-family: "Montserrat", sans-serif;
+    color: rgb(236, 236, 236);
+    font-size: 16px;
+    font-weight: 300;
+}
